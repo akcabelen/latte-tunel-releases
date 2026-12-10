@@ -29,7 +29,7 @@ Windows bazen “bilinmeyen yayıncı” uyarısı gösterebilir (kod imzası he
 ### macOS
 | Dosya | Ne zaman |
 |---|---|
-| [Latte-Tunel-0.1.6-mac-arm64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-arm64.dmg) | Apple Silicon (M1 / M2 / M3 / M4) |
+| [Latte-Tunel-0.1.6-mac-arm64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-arm64.dmg) | Apple Silicon (M1 ve sonrası) |
 | [Latte-Tunel-0.1.6-mac-x64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-x64.dmg) | Intel Mac |
 
 İlk açılışta güvenlik uyarısı çıkabilir: dosyaya **sağ tıklayın → Aç**.  
