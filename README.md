@@ -12,15 +12,15 @@
 
 ## Hangi dosyayı indirmeliyim?
 
-En güncel sürüm: **[v0.1.6](https://github.com/akcabelen/latte-tunel-releases/releases/tag/v0.1.6)**  
+En güncel sürüm: **[v0.1.7](https://github.com/akcabelen/latte-tunel-releases/releases/tag/v0.1.7)**  
 Tüm sürümler: [Releases](https://github.com/akcabelen/latte-tunel-releases/releases)
 
 ### Windows
 | Dosya | Ne zaman |
 |---|---|
-| [Latte-Tunel-0.1.6-x64.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-x64.exe) | Modern 64 bit Windows (çoğu bilgisayar) |
-| [Latte-Tunel-0.1.6-ia32.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-ia32.exe) | Eski / 32 bit Windows |
-| [Latte-Tunel-0.1.6.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6.exe) | Tek kurulumda hem 64 hem 32 bit |
+| [Latte-Tunel-0.1.7-x64.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-x64.exe) | Modern 64 bit Windows (çoğu bilgisayar) |
+| [Latte-Tunel-0.1.7-ia32.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-ia32.exe) | Eski / 32 bit Windows |
+| [Latte-Tunel-0.1.7.exe](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7.exe) | Tek kurulumda hem 64 hem 32 bit |
 
 Kurulum sihirbazını tamamlayın. İsterseniz otomatik başlatı açık bırakın; Windows açılınca Tünel tepside hazır olur.
 
@@ -29,21 +29,21 @@ Windows bazen “bilinmeyen yayıncı” uyarısı gösterebilir (kod imzası he
 ### macOS
 | Dosya | Ne zaman |
 |---|---|
-| [Latte-Tunel-0.1.6-mac-arm64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-arm64.dmg) | Apple Silicon (M1 ve sonrası) |
-| [Latte-Tunel-0.1.6-mac-x64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-x64.dmg) | Intel Mac |
+| [Latte-Tunel-0.1.7-mac-arm64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-mac-arm64.dmg) | Apple Silicon (M1 ve sonrası) |
+| [Latte-Tunel-0.1.7-mac-x64.dmg](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-mac-x64.dmg) | Intel Mac |
 
 İlk açılışta güvenlik uyarısı çıkabilir: dosyaya **sağ tıklayın → Aç**.  
-İsterseniz [arm64 zip](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-arm64.zip) veya [Intel zip](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-mac-x64.zip) de kullanabilirsiniz.
+İsterseniz [arm64 zip](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-mac-arm64.zip) veya [Intel zip](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-mac-x64.zip) de kullanabilirsiniz.
 
 ### Linux / Raspberry Pi
 | Dosya | Ne zaman |
 |---|---|
-| [Latte-Tunel-0.1.6-linux-arm64.AppImage](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-linux-arm64.AppImage) | **Raspberry Pi 4/5 (64 bit OS) — önerilen** |
-| [Latte-Tunel-0.1.6-linux-arm64.deb](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-linux-arm64.deb) | Pi / arm64 deb paketi |
-| [Latte-Tunel-0.1.6-linux-x86_64.AppImage](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-linux-x86_64.AppImage) | Masaüstü Linux 64 bit |
-| [Latte-Tunel-0.1.6-linux-amd64.deb](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.6/Latte-Tunel-0.1.6-linux-amd64.deb) | Masaüstü Linux deb (amd64) |
+| [Latte-Tunel-0.1.7-linux-arm64.AppImage](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-linux-arm64.AppImage) | **Raspberry Pi 4/5 (64 bit OS) — önerilen** |
+| [Latte-Tunel-0.1.7-linux-arm64.deb](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-linux-arm64.deb) | Pi / arm64 deb paketi |
+| [Latte-Tunel-0.1.7-linux-x86_64.AppImage](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-linux-x86_64.AppImage) | Masaüstü Linux 64 bit |
+| [Latte-Tunel-0.1.7-linux-amd64.deb](https://github.com/akcabelen/latte-tunel-releases/releases/download/v0.1.7/Latte-Tunel-0.1.7-linux-amd64.deb) | Masaüstü Linux deb (amd64) |
 
-AppImage için: `chmod +x Latte-Tunel-0.1.6-linux-….AppImage` sonra dosyayı çalıştırın.  
+AppImage için: `chmod +x Latte-Tunel-0.1.7-linux-….AppImage` sonra dosyayı çalıştırın.  
 Raspberry Pi için **64 bit** işletim sistemi gerekir (32 bit Pi paketi yok).
 
 ---
